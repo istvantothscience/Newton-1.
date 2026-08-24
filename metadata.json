@@ -1,0 +1,6 @@
+{
+  "name": "Newton I. törvénye Gyakorló",
+  "description": "6. osztályos fizika gyakorlófelület Newton I. törvényéről (tehetetlenség törvénye) 5 feleletválasztós kérdéssel, azonnali visszajelzéssel és pontszámlálóval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
